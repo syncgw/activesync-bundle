@@ -321,7 +321,7 @@ class masSearch {
 
 		// load old search results?
 		foreach ($hids as $hid)
-			$found += $mas->searchId(masHandler::LOAD, $hid);
+			$found += $mas->searchId(masHandler::LOAD, [ 'hid' => $hid ]);
 
 		if (!count($found) || $opts['RebuildResults']) {
 

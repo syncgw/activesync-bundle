@@ -1320,7 +1320,7 @@ class masHandler extends XML {
 		// load list of GUID?
 		if ($mod & self::LOAD) {
 
-			$usr->xpath('//Device[DeviceId="'.$act.'"]/DataStore[HandlerID="'.$parm.'"]/Search/.');
+			$usr->xpath('//Device[DeviceId="'.$act.'"]/DataStore[HandlerID="'.$parm['hid'].'"]/Search/.');
 			while ($usr->getItem()) {
 
 				$ip = $usr->savePos();
@@ -1328,7 +1328,7 @@ class masHandler extends XML {
 				while (($v = $usr->getItem()) !== null) {
 
 					$v = explode('/', $v);
-					$rc[] = [ $parm, $v[1], $v[2] ];
+					$rc[] = [ $parm['hid'], $v[1], $v[2] ];
 					$usr->delVar(null, false);
 				}
 				$usr->restorePos($ip);
