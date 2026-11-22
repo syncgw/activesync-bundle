@@ -18,6 +18,7 @@ composer require syncgw/activesync-bundle
 ```
 
 ## License ##
+
 This plugin is released under the [GNU General Public License v3.0](./LICENSE).
 
 ## Donation ##
