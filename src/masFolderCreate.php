@@ -6,7 +6,7 @@ declare(strict_types=1);
  *
  *	@package	sync*gw
  * 	@subpackage	ActiveSync support
- *	@copyright	(c) 2008 - 2026 Florian Daeumling, Germany. All right reserved
+ *	@copyright	(c) Florian Daeumling, Germany. All right reserved
  * 	@license 	https://www.gnu.org/licenses/gpl-3.0.en.html
  */
 
